@@ -5,22 +5,20 @@
   </picture>
 </a>
 
-สวัสดีครับ เรียกผมว่า Jame ก็ได้ ผมเป็นนักพัฒนา backend อยู่ที่ประเทศไทย เขียน Python กับ Django, TypeScript, Go และ Swift
+Hi, I'm Jame, a backend developer in Thailand. I write Python with Django, TypeScript, Go, and Swift.
 
-*Hi, I'm Jame, a backend developer in Thailand.*
+## Open source work
 
-## งานที่เปิดให้ดูโค้ดได้
-
-| โปรเจกต์ | ทำอะไร |
+| Project | What it does |
 | :-- | :-- |
-| **[Forge](https://github.com/Krittin-Khanueng/forge)**<br><sub>Swift, SwiftUI</sub> | แอป macOS ที่รวม Homebrew, npm, pnpm, Yarn, Bun, uv และ Cargo ไว้ในหน้าต่างเดียว ดูได้ว่าแพ็กเกจไหนเก่าแล้วสั่งอัปเดตพร้อมกัน |
-| **[mcp-broker](https://github.com/Krittin-Khanueng/mcp-broker)**<br><sub>TypeScript, Bun, SQLite</sub> | ตัวกลางให้ AI agent หลายตัวหากันเจอ ฝากข้อความถึงกัน และคุยเป็นกลุ่มข้าม session ได้ผ่าน MCP |
-| **[K-Tax](https://github.com/Krittin-Khanueng/assessment-tax)**<br><sub>Go, PostgreSQL</sub> | API คำนวณภาษีเงินได้บุคคลธรรมดาแบบขั้นบันได โจทย์จาก Go Software Engineering Bootcamp รุ่นที่ 2 |
+| **[Forge](https://github.com/Krittin-Khanueng/forge)**<br><sub>Swift, SwiftUI</sub> | A macOS app that brings Homebrew, npm, pnpm, Yarn, Bun, uv, and Cargo into one window. See which packages are outdated and update them together. |
+| **[mcp-broker](https://github.com/Krittin-Khanueng/mcp-broker)**<br><sub>TypeScript, Bun, SQLite</sub> | A broker that lets AI agents find each other, leave messages, and talk in group channels across sessions over MCP. |
+| **[K-Tax](https://github.com/Krittin-Khanueng/assessment-tax)**<br><sub>Go, PostgreSQL</sub> | An API that calculates progressive personal income tax, built as an assignment for the second Go Software Engineering Bootcamp. |
 
-ลองใช้ Forge ได้เลย (macOS 26 ขึ้นไป)
+Try Forge (macOS 26 or later):
 
 ```bash
 brew install --cask Krittin-Khanueng/tap/forge
 ```
 
-เว็บส่วนตัว: **[krittinkhanueng.com](https://krittinkhanueng.com)**
+Website: **[krittinkhanueng.com](https://krittinkhanueng.com)**
