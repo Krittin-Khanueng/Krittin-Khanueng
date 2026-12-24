@@ -7,7 +7,7 @@
 
 Hi, I'm Jame, a backend developer in Thailand. I write Python with Django, TypeScript, Go, and Swift.
 
-## Open source work
+## Public projects
 
 | Project | What it does |
 | :-- | :-- |
